@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ARC Consulting | Unlock ROI with AI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-navy: #0E2D47;
+      --accent-blue: #2E77B7;
+      --accent-teal: #4DB8A6;
+      --off-white: #F8F8F8;
+      --card-bg: rgba(14, 45, 71, 0.03);
+      --glass: rgba(14, 45, 71, 0.04);
+      --text-dark: #0E2D47;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+      color: var(--text-dark);
+      background: var(--off-white);
+    }
+.brand-logo {
+  height: 64px;
+  width: auto;
+  display: block;
+}
+
+    .navbar {
+      backdrop-filter: blur(6px);
+      background: var(--glass);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+.nav-link {
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.brand-wordmark {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--primary-navy);
+}
+
+ .tagline {
+  color: var(--accent-teal);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+
+
+    .hero {
+      padding: 80px 0;
+      background: #ffffff;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--accent-teal);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 2px;
+      background: var(--accent-teal);
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    .hero h1 .line-navy { color: var(--primary-navy); display: block; }
+    .hero h1 .line-teal { color: var(--accent-teal); display: block; }
+
+    .hero p.lead {
+      font-size: 1.05rem;
+      margin-top: 1.25rem;
+      color: var(--primary-navy);
+    }
+
+    .cta-primary {
+      background: var(--primary-navy);
+      border: 2px solid var(--primary-navy);
+      color: white;
+      font-weight: 700;
+      height: 48px;
+      border-radius: 0;
+      line-height: 1;
+    }
+
+    .cta-secondary {
+      background: var(--primary-navy);
+      border: 2px solid var(--primary-navy);
+      color: white;
+      font-weight: 700;
+      height: 48px;
+      border-radius: 0;
+      line-height: 1;
+    }
+
+    .cta-primary:hover {
+      background: var(--accent-blue);
+      border-color: var(--accent-blue);
+      color: white;
+    }
+
+    .cta-secondary:hover {
+      background: var(--accent-blue);
+      border-color: var(--accent-blue);
+      color: white;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border-radius: 0;
+      padding: 1.75rem;
+      border: 1px solid rgba(0,0,0,0.07);
+      border-top: 3px solid var(--accent-teal);
+      transition: box-shadow .25s ease;
+      height: 100%;
+    }
+
+    .service-card:hover {
+      box-shadow: 0 12px 32px rgba(0,0,0,0.07);
+    }
+
+    .service-number {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      color: var(--accent-teal);
+      margin-bottom: 0.6rem;
+    }
+
+    .mission-block {
+      border-left: 3px solid var(--accent-teal);
+      padding: 0.75rem 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .mission-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: var(--accent-teal);
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .process-steps {
+      position: relative;
+      display: flex;
+      gap: 0;
+    }
+
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      right: 20px;
+      height: 1px;
+      background: rgba(14,45,71,0.15);
+      z-index: 0;
+    }
+
+    .process-step {
+      flex: 1;
+      text-align: center;
+      padding: 0 1rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .process-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--primary-navy);
+      color: white;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .process-step h6 {
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
+      color: var(--primary-navy);
+    }
+
+    .process-step p {
+      font-size: 0.82rem;
+      color: var(--primary-navy);
+      opacity: 0.75;
+      margin: 0;
+    }
+
+    @media (max-width: 767.98px) {
+      .process-steps { flex-direction: column; gap: 2rem; }
+      .process-steps::before { display: none; }
+    }
+
+    h3, h5, p, a, ul, li {
+      color: var(--primary-navy);
+    }
+
+    section h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      color: var(--primary-navy);
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding: 3rem 0;
+      border-top: 1px solid rgba(0,0,0,0.05);
+      color: var(--primary-navy);
+    }
+
+    a.neon {
+      color: var(--accent-teal);
+      text-decoration: none;
+    }
+
+    @media (max-width: 767.98px) {
+      .hero { padding: 48px 1rem; }
+      .hero h1 { font-size: clamp(1.5rem, 6vw, 2.5rem); }
+      .hero-eyebrow { font-size: 0.65rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg py-3">
+  <div class="container">
+   <a class="navbar-brand" href="#">
+  <img src="logo.png" alt="ARC Consulting logo" class="brand-logo" style="height:80px;width:auto;" />
+</a>
+
+
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="text-muted">menu</span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navmenu">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item"><a class="nav-link text-dark" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#process">Process</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8">
+        <div class="hero-eyebrow">AI Advisory for Private Equity</div>
+        <h1>
+          <span class="line-navy">AI solutions tailored to your portfolio.</span>
+          <span class="line-teal">So your data drives better decisions.</span>
+        </h1>
+        <p class="lead">ARC partners with PE firms and portfolio companies to identify, build, and deploy AI solutions that turn operational complexity into competitive advantage.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#contact" class="btn cta-primary px-4">Schedule an Intro Call</a>
+          <a href="#services" class="btn cta-secondary px-4">See How It Works</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- SERVICES -->
+<section id="services" class="py-5">
+  <div class="container">
+    <h3 class="mb-4">Our Services</h3>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="service-card">
+          <div class="service-number">01</div>
+          <h5>AI Strategy & Consultation</h5>
+          <p>We learn your business, identify where AI can create real value, and deliver a clear roadmap for your portfolio.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card">
+          <div class="service-number">02</div>
+          <h5>Custom AI Implementation</h5>
+          <p>We build AI solutions around your specific needs, including forecasting models, alternative data integrations, and centralized portfolio analytics.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card">
+          <div class="service-number">03</div>
+          <h5>Ongoing Support & Optimization</h5>
+          <p>We stay engaged to monitor performance, refine models, and ensure your solutions keep delivering as your portfolio evolves.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="py-5">
+  <div class="container">
+    <h3 class="mb-5">Our Process</h3>
+    <div class="process-steps">
+
+      <div class="process-step">
+        <div class="process-circle">1</div>
+        <h6>Discovery</h6>
+        <p>We learn your business, your data, and the decisions that matter most.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="process-circle">2</div>
+        <h6>Assessment</h6>
+        <p>We identify where AI creates real value and where it doesn't.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="process-circle">3</div>
+        <h6>Implementation</h6>
+        <p>We build and deploy solutions integrated with your existing systems.</p>
+      </div>
+
+      <div class="process-step">
+        <div class="process-circle">4</div>
+        <h6>Optimization</h6>
+        <p>We refine and evolve your AI systems as your portfolio grows.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5">
+  <div class="container">
+    <h3 class="mb-4">About ARC Consulting</h3>
+    <p>ARC Consulting is an artificial intelligence advisory and implementation firm built for private equity. We work with PE firms and their portfolio companies to build practical AI systems that turn operational data into better decisions.</p>
+    <div class="mission-block">
+      <div class="mission-label">Our Mission</div>
+      <p class="mb-0">To deliver practical artificial intelligence solutions that create genuine, measurable results for every business we serve.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="pt-5 pb-2">
+  <div class="container">
+    <h3>Get in Touch</h3>
+    <p>Schedule a 30 minute call to share your portfolio goals and explore how AI can start delivering real results.</p>
+
+    <div class="calendly-inline-widget mt-4" data-url="https://calendly.com/mike-arc-consulting/30min" style="min-width:320px;height:700px;"></div>
+
+    <p class="mt-4 fs-5">Prefer email?
+      <a class="neon fw-semibold" href="mailto:contact@arc-consulting.ai">contact@arc-consulting.ai</a>
+    </p>
+
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="container d-flex justify-content-between flex-wrap">
+    <div>
+      <div class="brand-wordmark" style="font-size:1rem">ARC Consulting</div>
+    </div>
+    <div class="small">© <span id="year"></span> ARC Consulting — All rights reserved.</div>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+</body>
+</html>

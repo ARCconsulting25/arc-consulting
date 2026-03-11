@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ARC Consulting — Blog</title>
+
+  <!-- Bootstrap + Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-navy: #0E2D47;
+      --accent-blue: #2E77B7;
+      --accent-teal: #4DB8A6;
+      --off-white: #F8F8F8;
+      --card-bg: rgba(14, 45, 71, 0.03);
+      --glass: rgba(14, 45, 71, 0.04);
+      --text-dark: #0E2D47;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+      color: var(--text-dark);
+      background: var(--off-white);
+    }
+
+    .navbar {
+      backdrop-filter: blur(6px);
+      background: var(--glass);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .brand-logo {
+      height: 80px;
+      width: auto;
+      display: block;
+    }
+
+    .tagline {
+      color: var(--accent-teal);
+      font-weight: 600;
+      letter-spacing: 1px;
+      font-size: .9rem;
+      text-transform: uppercase;
+    }
+
+    .nav-link {
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--primary-navy) !important;
+    }
+    .nav-link:hover { opacity: .85; }
+
+    .page-hero {
+      padding: 4.5rem 0 1.5rem;
+    }
+
+    .page-hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      color: var(--primary-navy);
+      margin-bottom: .75rem;
+    }
+
+    .page-hero p {
+      max-width: 64ch;
+      color: var(--primary-navy);
+      opacity: .9;
+      margin-bottom: 0;
+    }
+
+    .post-card {
+      background: white;
+      border-radius: 16px;
+      padding: 1.5rem;
+      border: 1px solid rgba(0,0,0,0.06);
+      transition: transform .18s ease, box-shadow .18s ease;
+      height: 100%;
+    }
+
+    .post-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+    }
+
+    .post-meta {
+      font-size: .85rem;
+      color: rgba(14,45,71,0.7);
+      margin-bottom: .5rem;
+    }
+
+    .post-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: .5rem;
+    }
+
+    .post-excerpt {
+      color: rgba(14,45,71,0.9);
+      margin-bottom: 1rem;
+    }
+
+    a.neon {
+      color: var(--accent-teal);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a.neon:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 4rem;
+      padding: 3rem 0;
+      border-top: 1px solid rgba(0,0,0,0.05);
+      color: var(--primary-navy);
+      background: transparent;
+    }
+
+    @media (max-width: 767.98px) {
+      .brand-logo { height: 64px; }
+      .page-hero { padding: 3.5rem 0 1.25rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg py-3">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="index.html#home">
+        <img src="logo.png" alt="ARC Consulting logo" class="brand-logo">
+        <div class="tagline">AI · Strategy · ROI</div>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="text-muted">menu</span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navmenu">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#process">Process</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="page-hero">
+    <div class="container">
+      <h1>Insights</h1>
+      <p>
+        Practical notes on AI execution, forecasting, and decision support — built for operators and investors.
+      </p>
+    </div>
+  </header>
+
+  <!-- POSTS GRID -->
+  <main class="pb-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Post 1 -->
+        <div class="col-lg-6">
+          <div class="post-card">
+            <div class="post-meta">Private Equity · Execution · ROI</div>
+            <div class="post-title">The AI Execution Gap in Private Equity</div>
+            <div class="post-excerpt">
+              Why most portfolio AI initiatives stall — and what actually drives measurable ROI in real operating environments.
+            </div>
+            <a class="neon" href="posts/ai-execution-gap.html">Read article →</a>
+          </div>
+        </div>
+
+        <!-- Post 2 (placeholder) -->
+        <div class="col-lg-6">
+          <div class="post-card">
+            <div class="post-meta">Forecasting · Seasonality · Planning</div>
+            <div class="post-title">Seasonality-Aware Forecasting: A Practical Playbook</div>
+            <div class="post-excerpt">
+              How to build forecasts that handle messy data, holidays, and real-world constraints — without over-engineering.
+            </div>
+            <a class="neon" href="posts/seasonality-forecasting.html">Read article →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container d-flex justify-content-between flex-wrap gap-3">
+      <div>
+        <div style="font-family:'Montserrat',sans-serif;font-weight:700;letter-spacing:.04em;">ARC Consulting</div>
+        <div class="tagline small">AI · Strategy · ROI</div>
+      </div>
+      <div class="small">© <span id="year"></span> ARC Consulting — All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
